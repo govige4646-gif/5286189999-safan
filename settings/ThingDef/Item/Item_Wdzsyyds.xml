@@ -1,0 +1,991 @@
+﻿<ThingDefs><List>
+<ThingDef Type="Item" Name="Item_Hmxldan" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>鸿蒙修炼丹</ThingName>
+		<TexPath>Spr\HMsq.png</TexPath>
+		<Desc>[color=#D2691E]服用后一天内提高修炼速度/突破概率。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+				<EatDirectable>1</EatDirectable>
+				<Modifier>Item_Hmxldan</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+				<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	
+<ThingDef Type="Item" Name="Item_888" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>轮回重生丹</ThingName>
+		<TexPath>Spr\langdan.png</TexPath>
+		<Desc>[color=#D2691E]服用后重归凡人肉身再造身躯 并保留参悟，查阅功能仅神修能触发。</Desc>
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+				<Lingering>1</Lingering>
+				<Reborn>4</Reborn>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+				<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+		<StoryBnts>
+		<li Name="古代密卷" Desc="查阅密卷" Story="Story_Item_GodPractice_MiJuan" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+		</StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_333" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>万寿丹</ThingName>
+		<TexPath>Spr\00syuandan.png</TexPath>
+		<Desc>[color=#D2691E]服用能延长寿元一万年，并大幅推迟天劫。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+				<EatDirectable>1</EatDirectable>
+				<Modifier>Item_021</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+				<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_444" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>御剑丹</ThingName>
+		<TexPath>Spr\YJDdan.png</TexPath>
+		<Desc>[color=#D2691E]服用能增加6个法宝位和0.6%回灵倍率，并增加60条分神</Desc>
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+			<GodSoulCount>60</GodSoulCount>
+			<Modifier>Item_041</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+				<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_555" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>功德丹</ThingName>
+		<TexPath>Spr\GDDdan.png</TexPath>
+		<Desc>[color=#D2691E]服用能增加1点功德。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_051</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems><Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_909" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>护体丹</ThingName>
+		<TexPath>Spr\hddan.png</TexPath>
+		<Desc>[color=#D2691E]服用能提升护盾强度加值和护盾强度加成。</Desc>
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_792</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+				<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_808" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>六维丹</ThingName>
+		<TexPath>Spr\Lwdan.png</TexPath>
+		<Desc>[color=#D2691E]服用能大幅增加五维。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Item_707</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+				<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_009" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>增道丹</ThingName>
+		<TexPath>Spr\Hmjddan.png</TexPath>
+		<Desc>[color=#D2691E]服用能增加1道行。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_090</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+				<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_509" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>失道丹</ThingName>
+		<TexPath>Spr\Nddan.png</TexPath>
+		<Desc>[color=#D2691E]服用能减1道行。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_685</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+				<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	<ThingDef Type="Item" Name="Item_8087" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>演道丹</ThingName>
+		<TexPath>Spr\Hmyddan.png</TexPath>
+		<Desc>[color=#D2691E]服用加1天谴值。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_8086</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_9099" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>灵源丹</ThingName>
+		<TexPath>Spr\Sddan.png</TexPath>
+		<Desc>[color=#D2691E]服用能提升灵气上限2000，每个品阶都能提升药力效果建议幽淬12阶后使用。</Desc>
+		<Rate>1</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_2413</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_724" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>封神丹</ThingName>
+		<TexPath>Spr\Hmfsdan.png</TexPath>
+		<Desc>[color=#D2691E]服用能让《在世金仙》境界永远去除天劫，可以历练但是无法再度天劫。</Desc>
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_9906</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_4001825" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>分神丹</ThingName>
+		<TexPath>Spr\Hmsxdan.png</TexPath>
+		<Desc>[color=#D2691E]服用能获得一条分神，并增加闪避。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+			<GodSoulCount>1</GodSoulCount>
+				<Modifier>Item_4444999</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_22648" Parent="DanBase">
+		<MaxStack>100</MaxStack>
+		<ThingName>神威丹</ThingName>
+		<TexPath>Spr\Hmswdan.png</TexPath>
+		<Desc>[color=#D2691E]服用后神道修行者增加1点神性，神性越高伤害越高，但是100%神性小人会飞升走了哦！</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_111222</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+			</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_8423" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>红尘丹</ThingName>
+		<TexPath>Spr\Hmrhdan.png</TexPath>
+		<Desc>[color=#D2691E]服用后对神道修行者增加99点人性，人性越高伤害越低，随着时间增长神性会慢慢提高到达100%就飞升走了哦！</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_060631</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_07216" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>神居丹</ThingName>
+		<TexPath>Spr\Hmsjdan.png</TexPath>
+		<Desc>[color=#D2691E]服用能增加神道修行者神国可容纳神民数一万，但很容易不小心使用过多，超过可控神民数，导致怨念积累，产生怨念天劫。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_07217</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_2025" Parent="DanBase">
+		<MaxStack>9999</MaxStack>
+		<ThingName>神迁丹</ThingName>
+		<TexPath>Spr\Hmejiudan.png</TexPath>
+		<Desc>[color=#D2691E]服用能让神道修行者神国减少一千可容纳神民数。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<Elixir>
+			<EatDirectable>1</EatDirectable>
+				<Modifier>Item_2026</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	
+<ThingDef Type="Item" Name="Item_yyds1" Parent="DanBase">
+		<ThingName>金鳞龙</ThingName>
+		<TexPath>Spr\Hmhfzld.png</TexPath>
+		<Desc>[color=#D2691E]装备后免疫伤害并提升最适温度，[color=#FF0000]佩戴时吃丹药都无效请卸下再吃[color=#FFFF00FF]仅限保护外门使用请自觉遵守规则。</Desc>	
+		<Rate>25</Rate>
+		<Beauty>100</Beauty>
+		<MaxStack>1</MaxStack>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+		<Equip>
+		<ToolModifier>Modifier_WDyyds</ToolModifier>
+		<TemperatureMaxAdd>9999</TemperatureMaxAdd>
+		<TemperatureMinAdd>-273</TemperatureMinAdd>
+		</Equip>
+			<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+			<Item name = "Item_LingStone" count = "1"/>
+			</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	
+<ThingDef Type="Item" Name="Item_Jyb1" Parent="DanBase">
+		<ThingName>金元宝</ThingName>
+		<TexPath>Spr\JYBmmig.png</TexPath>
+		<Desc>[color=#D2691E]修仙界宝物可交易，价值10万灵石。</Desc>	
+		<Rate>25</Rate>
+		<Beauty>100</Beauty>
+		<MaxStack>1</MaxStack>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+		</PhysicalLables>
+				<Prices>
+				<TalkType>3</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="100000"/>
+					<SalePrice Value="100000" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="100000" />
+					<SalePrice Value="100000" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="100000" />
+					<SalePrice Value="100000" />
+				</li>
+			</Prices>
+		<Equip>
+		</Equip>
+			<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+			<Item name = "Item_LingStone" count = "88888"/>
+			</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Jin</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	
+<ThingDef Type="Item" Name="Item_Wiudan" Parent="DanBase">
+		<ThingName>心境丹</ThingName>
+		<TexPath>Spr\Wddanih.png</TexPath>
+		<Desc>[color=#D2691E]服用提升1点心境基础值。</Desc>
+		<Rate>1</Rate>
+		<Beauty>100</Beauty>
+		<MaxStack>9999</MaxStack>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+				</PhysicalLables>
+			<Elixir>
+				<EatDirectable>1</EatDirectable>
+				<Modifier>Item_wddlki</Modifier>
+			</Elixir>
+			<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+			<Item name = "Item_LingStone" count = "2000"/>
+			</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+		
+<ThingDef Type="Item" Name="Item_JXhuanmj" Parent="DanBase">
+		<ThingName>养身花</ThingName>
+		<TexPath>Spr\JXhuanmg.png</TexPath>
+		<Desc>[color=#D2691E]据说装备后能自动回复饮水/饱食度，并提高移动速度。</Desc>
+		<Rate>25</Rate>
+		<Beauty>100</Beauty>
+		<MaxStack>9999</MaxStack>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+				</PhysicalLables>
+		<Equip>
+		<ToolModifier>Item_JXhuanmg</ToolModifier>
+		</Equip>
+			<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+			<Item name = "Item_LingStone" count = "2000"/>
+			</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	
+<ThingDef Type="Item" Name="Item_Xlidaniw" Parent="DanBase">
+		<ThingName>静心花</ThingName>
+		<TexPath>Spr\Xlidaniw.png</TexPath>
+		<Desc>[color=#D2691E]据说装备此花，心绪心如止水。</Desc>
+		<Rate>25</Rate>
+		<Beauty>100</Beauty>
+		<MaxStack>1</MaxStack>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+				</PhysicalLables>
+		<Equip>
+		<ToolModifier>Item_Xlidanimn</ToolModifier>
+		</Equip>
+			<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+			<Item name = "Item_LingStone" count = "2000"/>
+			</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	
+<ThingDef Type="Item" Name="Item_Yialhdir" Parent="DanBase">
+		<MaxStack>100</MaxStack>
+		<ThingName>天师回灵丹</ThingName>
+		<TexPath>Spr\Yialhdir.png</TexPath>
+		<Desc>[color=#D2691E]服用不管多少灵气一颗全部回复。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<MaxStack>9999</MaxStack>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+		<Elixir>
+			<EatDirectable>1</EatDirectable>
+			<Modifier>modifier_Yialhdim</Modifier>
+		</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	
+<ThingDef Type="Item" Name="Item_Jlhsdshd" Parent="DanBase">
+		<MaxStack>100</MaxStack>
+		<ThingName>神国信仰花</ThingName>
+		<TexPath>Spr\Jlhsdshd.png</TexPath>
+		<Desc>[color=#D2691E]服用能增加神道修行者，神国1000信徒和99w信仰。</Desc>
+		<Rate>9</Rate>
+		<Beauty>100</Beauty>
+		<MaxStack>9999</MaxStack>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth2</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+		<Elixir>
+			<EatDirectable>1</EatDirectable>
+			<Modifier>modifier_Jlhsdshd</Modifier>
+		</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+
+<ThingDef Type="Item" Name="Item_Swdanid" Parent="DanBase">
+		<ThingName>化粪炉</ThingName>
+		<TexPath>Spr\Swdand.png</TexPath>
+		<Desc>[color=#D2691E]据说有效解决地图粪便残留问题。</Desc>	
+		<Rate>1</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+		</PhysicalLables>
+		<Equip>
+		</Equip>
+			<BeMade>
+			<WorkToMake>1</WorkToMake>
+			<CostItems>
+			<Item name = "Item_Shit" count = "50"/>
+			</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	
+<ThingDef Type="Item" Name="Item_Zjdandjud" Parent="DanBase">
+		<ThingName>秘宝重认瓶</ThingName>
+		<TexPath>Spr\Zjdandjud.png</TexPath>
+		<Desc>[color=#D2691E]内门弟子服用后，选择地上的一件已经激活的秘宝，可以让那件秘宝的主人变为服用者。也可以选择一个圣器，解除圣器与神修的绑定</Desc>
+		<Rate>25</Rate>
+		<Beauty>100</Beauty>
+		<MaxStack>1</MaxStack>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+		</PhysicalLables>
+		<Elixir>
+			<Modifier>modifier_Mbrzdam</Modifier>
+		</Elixir>
+			<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+			<Item name = "Item_LingStone" count = "2000"/>
+			</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	
+<ThingDef Type="Item" Name="Item_Sfylangui" Parent="DanBase">
+		<ThingName>圣泉</ThingName>
+		<TexPath>Spr\Sfylangui.png</TexPath>
+		<Desc>[color=#D2691E]服用能解锁练体者全部精华，有治疗伤势效果，拥有灵源种埋下，五行灵值种植功能。</Desc>
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<MaxStack>1</MaxStack>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+		</PhysicalLables>
+		<Elixir>
+			<Lingering>1</Lingering>
+			<RecoveryLable>
+				<li>Dfood</li>
+				<li>None</li>
+				<li>OldScar</li>
+				<li>Jin</li>
+				<li>Mu</li>
+				<li>Shui</li>
+				<li>Huo</li>
+				<li>Tu</li>
+				<li>Ling</li>
+				<li>Soul</li>
+				</RecoveryLable>
+				<RecoveryValue>9999999</RecoveryValue>
+				<RecoveryDuration>0.2</RecoveryDuration>
+		</Elixir>
+		<BeMade>
+			<WorkToMake>1000</WorkToMake>
+			<CostItems>
+			<Item name = "Item_LingStone" count = "99999"/>
+			</CostItems>
+		</BeMade>
+		<DevourDatas>
+				<li Name="Item_BodyPractice_ShengMingLv1" Count="99999" Rate="1"/>-->
+				<li Name="Item_BodyPractice_ShengMingLv2" Count="99999" Rate="1"/>-->
+				<li Name="Item_BodyPractice_ShengMingLv3" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_SiWang" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_WuHui" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_WuXing" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_GuShouGuFen" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_GuShouJingXue" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_DaYaoYuanJing" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_JiaoLongYuanJing" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_XiongFengYuanJing" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_ZhuLongYuanJing" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_EXJin" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_EXMu" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_EXShui" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_EXHuo" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_EXTu" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_FengShuiLing" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_FengShuiSha" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_Chun" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_Xia" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_Qiu" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_Dong" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_YongYe" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_JieMie" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_TaiXu" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_XuanTian" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_JiuYang" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_XuanYue" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_TaiYang" Count="99999" Rate="1"/>
+				<li Name="Item_BodyPractice_TaiYin" Count="99999" Rate="1"/>
+		</DevourDatas>
+		</Item>
+		<StoryBnts>
+		<li Name="灵源种埋下" Desc="将此物埋在地下。" Script="world:CastMagic(bind,'Other_BuryObject','res/Sprs/ui/icon_hand')" Icon="res/Sprs/ui/icon_hand"/>
+		<li Name="金灵植种下" Desc="种植以生成金灵植。" Script="GameUlt.BuildLingPlant(bind, 'LingZhi_Jin')" Icon="res/Sprs/ui/icon_hand"/>
+		<li Name="木灵植种下" Desc="种植以生成木灵植。" Script="GameUlt.BuildLingPlant(bind, 'LingZhi_Mu')" Icon="res/Sprs/ui/icon_hand"/>
+		<li Name="水灵植种下" Desc="种植以生成水灵植。" Script="GameUlt.BuildLingPlant(bind, 'LingZhi_Shui')" Icon="res/Sprs/ui/icon_hand"/>
+		<li Name="火灵植种下" Desc="种植以生成火灵植。" Script="GameUlt.BuildLingPlant(bind, 'LingZhi_Huo')" Icon="res/Sprs/ui/icon_hand"/>
+		<li Name="土灵植种下" Desc="种植以生成土灵植。" Script="GameUlt.BuildLingPlant(bind, 'LingZhi_Tu')" Icon="res/Sprs/ui/icon_hand"/>
+		</StoryBnts>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+	</ThingDef>
+	
+<ThingDef Type="Item" Name="Item_Jbofan1" Parent="SimpleFoodBase">
+	<TexPath>res/Sprs/object/object_food003</TexPath>		
+	<ThingName>神仙饭</ThingName>
+	<Desc>[color=#D2691E]美味绝伦不开心就干饭，吃完给小人加各种心情词条，还能治疗各种伤势。</Desc>
+	<Tags>
+		<Tag Name="Food" Level="14"/>
+		<Tag Name="DiscipleFood" Level="14"/>
+		<Tag Name="BowlFood" Level="1"/>
+		<Tag Name="Tame" Level="25"/>
+		<Tag Name="TameMeat" Level="1"/>
+		<Tag Name="TameVeg" Level="1"/>
+	</Tags>
+	<Rate>9</Rate>
+	<MaxStack>9999</MaxStack>
+	<Beauty>99</Beauty>
+	<Item>
+		<Food>
+			<EatDirectable>1</EatDirectable>
+			<Nutrition>100</Nutrition>
+			<Water>100</Water>
+			<FunAddion>100</FunAddion>
+			<PracticeNutrition>1000</PracticeNutrition>
+			<Moods>
+				<li>Eat9</li>
+				<li>BeautyExpect6</li>
+				<li>BedroomFengShuiExpect5</li>
+				<li>BedroomExpect7</li>
+				<li>BaseExpect3</li>
+				<li>ClothesExpect3</li>
+				<li>Dan_Happiness</li>
+				<li>Sleep8</li>
+				<li>SocialContact9</li>
+				<li>Work</li>
+				<li>SocialContact6</li>
+				<li>SocialContact10</li>
+				<li>FoundOrganization3</li>
+				<li>Mood_BasePracticeAchievements2</li>
+				<li>NiceThing1_1</li>
+				<li>NiceThing2_1</li>
+				<li>FrameOfMind6</li>
+				<li>PracticeElement1</li>
+				<li>FengShui1</li>
+				<li>Tool_PerfectWorld</li>
+				<li>Mood_Tool_LunHui_QiYuan</li>
+				<li>Mood_GreenBrothel</li>
+				<li>Entertainment6</li>
+			</Moods>
+		</Food>
+		<Elixir>
+				<RecoveryLable>
+					<li>Dfood</li>
+					<li>None</li>
+					<li>OldScar</li>
+					<li>Jin</li>
+					<li>Mu</li>
+					<li>Shui</li>
+					<li>Huo</li>
+					<li>Tu</li>
+					<li>Ling</li>
+					<li>Soul</li>
+				</RecoveryLable>
+				<RecoveryValue>9999999</RecoveryValue>
+				<RecoveryDuration>0.2</RecoveryDuration>
+			</Elixir>
+		<BeMaterial>
+			<RateWhenBeMain>15</RateWhenBeMain>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<Condition>
+					<Skills>
+						<!--<Skill name = "sss" level="1"/>-->
+					</Skills>
+					<Researchs>
+						<!--<Research name = "sss" level="1"/>-->
+					</Researchs>
+			</Condition>
+			<CostItems>
+					<Item name = "Item_LingStone" count = "2000"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	</ThingDef>
+</List></ThingDefs>

@@ -1,0 +1,254 @@
+﻿<ModifierDefs><List>
+	<Modifier Name="Item_021" Type="Normal">
+		<DisplayName>寿元丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="MaxAge" AddV="10000"/>
+		<li Name="NeckCountdownAddV" AddV="999999"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_Hmxldan" Type="Normal">
+		<DisplayName>鸿蒙修炼丹</DisplayName>
+		<Desc>此人受鸿蒙修炼丹影响，大幅提升修炼速度，突破概率。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>100</Duration>
+		<Display>1</Display>
+	<Properties>
+		<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="30"/>
+		<li Name="PracticeRateAddPFromDan" AddP="999"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_041" Type="Normal">
+		<DisplayName>御剑丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="NpcFight_FabaoNum" AddV="12"/>
+		<li Name="NpcFight_FabaoLingRecoverK" AddV="0.6"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_051" Type="Normal">
+		<DisplayName>功德丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="GodPenaltyAddV" AddV="-1"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_792" Type="Normal">
+		<DisplayName>护体丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="NpcFight_ShieldConversionRate" AddP="1"/>
+		<li Name="NpcFight_ShieldConversionRateAddP" AddV="2"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_707" Type="Normal">
+		<DisplayName>六维丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>10,10,10,10,10</BaseFive>
+	</Modifier>
+		<Modifier Name="Item_090" Type="Normal">
+		<DisplayName>增道丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="AbilityLvAddV" AddV="1"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_685" Type="Normal">
+		<DisplayName>失道丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="AbilityLvAddV" AddV="-1"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_8086" Type="Normal">
+		<DisplayName>演道丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="GodPenaltyAddV" AddV="1"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_2413" Type="Normal">
+		<DisplayName>灵源丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="NpcLingMaxValue" BAddV="2000"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_9906" Type="Normal">
+		<DisplayName>封神丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<SpecialFlags>
+		<li>FLAG_PRACTICEDIE</li>
+	</SpecialFlags>
+	</Modifier>
+		<Modifier Name="Item_4444999" Type="Normal">
+		<DisplayName>分神丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="NpcFight_BaseDodgeChance" AddV="1"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_111222" Type="Normal">
+		<DisplayName>神威丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="GodPractice_GodPowerAddV" AddV="1"/>
+	</Properties>
+	</Modifier>
+	<Modifier Name="Item_060631" Type="Normal">
+		<DisplayName>红尘丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="GodPractice_GodPowerAddV" AddV="-99"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_07217" Type="Normal">
+		<DisplayName>神居丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="GodCity_MaxResident" AddV="10000"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_2026" Type="Normal">
+		<DisplayName>神迁丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="GodCity_MaxResident" AddV="-1000"/>
+	</Properties>
+	</Modifier>
+  <Modifier Name="Modifier_WDyyds" Type="Normal">
+		<DisplayName>龙气护体</DisplayName>
+		<Desc>此人受金鳞龙影响，处于无敌状态。</Desc>
+    <Sync>1</Sync>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Properties>
+		<li Name="HappyConsumeConstant" AddV="-10"/>
+		<li Name="WaterConsumeConstant" AddV="-10"/>
+		</Properties>
+		<EffectBind>
+			<li Path="Effect/System/Shield/LightningShield" Bip="Dummy001" />
+			<li Path="Effect/System/Shield/TuShield" Bip="Dummy003" />
+		</EffectBind>
+    <LuaClassName>Modifier_WDyyds</LuaClassName>
+	</Modifier>
+		<Modifier Name="Item_wddlki" Type="Normal">
+		<DisplayName>心境丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+	<Properties>
+		<li Name="MindStateBaseValue" AddV="1"/>
+	</Properties>
+	</Modifier>
+		<Modifier Name="Item_JXhuanmg" Type="Normal">
+		<DisplayName>养身花</DisplayName>
+		<Desc>此人受养身花影响，自动回复饱食度并提高移动速度。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	<Properties>
+		<li Name="NutritionWaterAutoRecover" AddV="999999"/>
+		<li Name="WaterConsumeConstant" AddP="-999999"/>
+		<li Name="MoveSpeed" AddP="3"/>
+	</Properties>
+		<EffectBind>
+		    <li Path="Effect/System/Shield/StormShield" Bip="Dummy001" />
+		    <li Path="Effect/System/Shield/ArcaneShield" Bip="Dummy001" />
+		</EffectBind>
+	</Modifier>
+		<Modifier Name="Item_Xlidanimn" Type="Normal">
+		<DisplayName>静</DisplayName>
+		<Desc>此人受静心花影响，心绪静如止水。</Desc>
+		<Sync>1</Sync>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+	<Properties>
+		<li Name="EmotionAmplificationFactor" BAddP="-999999"/>
+	</Properties>
+		<SpecialFlags>
+			<li>FLAG_MINDHOLD</li>
+			<li>FLAG_LOCKMINDSTATE</li>
+		</SpecialFlags>
+		<EffectBind>
+		    <li Path="Effect/System/Shield/SmoothShield2" Bip="Dummy001" />
+		    <li Path="Effect/gsq/Prefab/ZaiShiXianRen_02" Bip="Dummy001" />
+		</EffectBind>
+	</Modifier>
+		<Modifier Name="modifier_Yialhdim" Type="Normal">
+		<DisplayName>天师回灵丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+		<li Name="LingAbsorbSpeed" BAddP="1"/>
+		</Properties>
+    <LuaClassName>modifier_Yialhdim</LuaClassName>
+	</Modifier>
+		<Modifier Name="modifier_Jlhsdshd" Type="Normal">
+		<DisplayName>信仰花</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+    <LuaClassName>modifier_Jlhsdshd</LuaClassName>
+	</Modifier>
+	<Modifier Name="modifier_Mbrzdam" Type="Normal">
+		<DisplayName>秘宝重任瓶</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1</Duration>
+		<Display>0</Display>
+    <LuaClassName>modifier_Mbrzdam</LuaClassName>
+	</Modifier>
+</List></ModifierDefs>
